@@ -39,7 +39,7 @@ window.GESCHICHTEN = [
       ["Ein ganz normaler Themenabend", "0:59"],
       ["Die Flasche", "4:47"],
       ["Der Abend nimmt seinen Lauf", "7:44"],
-      ["Der leere Platz", "9:10"],
+      ["Der leere Platz", "9:11"],
       ["Der Kommissar erwacht", "11:42"],
       ["Die Auflösung", "14:37"],
       ["Epilog", "16:53"]
@@ -59,13 +59,13 @@ window.GESCHICHTEN = [
       "Eigentlich ist es ein ganz normaler Auftrag: alte Tapete runter, neu streichen. Doch die alte Villa in Kelmis hat mehr zu erzählen, als Danny und Mano ahnen. Ein Fall für Leppak macht’s.",
     mitDabei: ["Danny", "Mano", "Gina", "Svenja", "Mario", "Magalie", "Hendrik", "Theo", "Nicolas", "Dieter"],
     kapitel: [
-      ["Dies, das, Ananas", "0:57"],
+      ["Dies, das, Ananas", "0:58"],
       ["Die Villa mit den drei Tapeten", "3:31"],
       ["Ein Land, das es nicht mehr gibt", "6:13"],
       ["Am Küchentisch", "7:47"],
       ["Wo vier Länder sich die Hand geben", "9:54"],
       ["Am Casinoweiher", "12:27"],
-      ["Das Wertvollste von Neutral-Moresnet", "14:20"],
+      ["Das Wertvollste von Neutral-Moresnet", "14:21"],
       ["Epilog", "16:34"]
     ]
   },
@@ -83,13 +83,13 @@ window.GESCHICHTEN = [
       "Karnevalssamstag in Kelmis. Im Plattweg treffen sich die Stars der Achtziger, Danny hat eine Überraschung in der Garage versteckt, und Alice freut sich schon auf ihre Bockwürstchen. Doch mitten in der Nacht ist plötzlich etwas verschwunden.",
     mitDabei: ["Danny", "Gina", "Svenja", "Thomas", "Alice", "Sven", "Franz", "Claudia", "Nicolas", "Göran", "Veronique"],
     kapitel: [
-      ["Vorglühen im Plattweg", "0:53"],
-      ["Die Garage", "6:05"],
-      ["Kölle goes Kenehemo", "9:15"],
-      ["Die leere Garage", "13:23"],
-      ["Die Jagd", "15:52"],
-      ["Schneewittchen", "18:32"],
-      ["Epilog", "22:15"]
+      ["Vorglühen im Plattweg", "0:58"],
+      ["Die Garage", "6:12"],
+      ["Kölle goes Kenehemo", "9:24"],
+      ["Die leere Garage", "13:35"],
+      ["Die Jagd", "16:07"],
+      ["Schneewittchen", "18:49"],
+      ["Epilog", "22:36"]
     ]
   },
   {
@@ -106,13 +106,13 @@ window.GESCHICHTEN = [
       "Ein Samstag im Juni, der Hochzeitstag von Danny und Gina. Beide haben eine Überraschung geplant, beide halten sie geheim, und plötzlich benimmt sich der ganze Freundeskreis sehr merkwürdig.",
     mitDabei: ["Danny", "Gina", "Göran", "Svenja", "Thomas", "Nicolas", "Claudia", "Alice", "Sven"],
     kapitel: [
-      ["Zwei Geheimnisse", "0:53"],
-      ["Göran und der Wein", "3:37"],
-      ["Das Frühstück", "5:52"],
-      ["Ausreden", "9:13"],
-      ["Göran auf Mission", "12:31"],
-      ["Viertel vor sieben", "14:47"],
-      ["Ein Tisch für zwei", "18:05"]
+      ["Zwei Geheimnisse", "0:58"],
+      ["Göran und der Wein", "3:41"],
+      ["Das Frühstück", "6:00"],
+      ["Ausreden", "9:27"],
+      ["Göran auf Mission", "12:47"],
+      ["Viertel vor sieben", "15:07"],
+      ["Ein Tisch für zwei", "18:25"]
     ]
   },
   {
@@ -129,13 +129,13 @@ window.GESCHICHTEN = [
       "Gina sagt die Halloween-Wanderung ab, und sechs Kinder sind todtraurig. Also nehmen die Papas die Sache selbst in die Hand: Gruselnacht oben auf der Alpakawiese, mit Zelten, Lagerfeuer und einer Nebelmaschine. Doch um Mitternacht ist auf der Wiese mehr los als geplant.",
     mitDabei: ["Danny", "Gina", "Göran", "Sven", "Mario", "Svenja", "Alice", "Magalie", "Romy", "Loïc", "Franz"],
     kapitel: [
-      ["Die Absage", "0:53"],
-      ["Leppak macht’s", "3:24"],
-      ["Hoch zur Wiese", "6:30"],
-      ["Die Leppaka’s von Montzen", "9:33"],
-      ["Licht im Haus", "13:13"],
-      ["Etwas ums Zelt", "16:04"],
-      ["Die Wanderung", "19:38"]
+      ["Die Absage", "0:58"],
+      ["Leppak macht’s", "3:22"],
+      ["Hoch zur Wiese", "6:29"],
+      ["Die Leppaka’s von Montzen", "9:26"],
+      ["Licht im Haus", "13:03"],
+      ["Etwas ums Zelt", "15:51"],
+      ["Die Wanderung", "19:23"]
     ]
   },
   {
