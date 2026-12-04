@@ -120,14 +120,23 @@ window.GESCHICHTEN = [
     titel: "Die Leppaka’s von Montzen",
     genre: "Grusel",
     datum: "05.12.2026",
-    dauer: "",
+    dauer: "23 Min.",
     farbe: "#2A2A2A",
     schrift: "#ECEAE4",
-    bild: "",
-    audio: "",
-    beschreibung: "",
-    mitDabei: [],
-    kapitel: []
+    bild: "bilder/05-leppakas.jpg",
+    audio: "audio/05-leppakas.m4a",
+    beschreibung:
+      "Gina sagt die Halloween-Wanderung ab, und sechs Kinder sind todtraurig. Also nehmen die Papas die Sache selbst in die Hand: Gruselnacht oben auf der Alpakawiese, mit Zelten, Lagerfeuer und einer Nebelmaschine. Doch um Mitternacht ist auf der Wiese mehr los als geplant.",
+    mitDabei: ["Danny", "Gina", "Göran", "Sven", "Mario", "Svenja", "Alice", "Magalie", "Romy", "Loïc", "Franz"],
+    kapitel: [
+      ["Die Absage", "0:53"],
+      ["Leppak macht’s", "3:24"],
+      ["Hoch zur Wiese", "6:30"],
+      ["Die Leppaka’s von Montzen", "9:33"],
+      ["Licht im Haus", "13:13"],
+      ["Etwas ums Zelt", "16:04"],
+      ["Die Wanderung", "19:38"]
+    ]
   },
   {
     nr: "06",
