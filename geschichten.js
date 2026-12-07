@@ -146,7 +146,7 @@ window.GESCHICHTEN = [
     dauer: "",
     farbe: "#2F6B4F",
     schrift: "#ECEAE4",
-    bild: "",
+    bild: "bilder/06-korkenklau.jpg",
     audio: "",
     beschreibung: "",
     mitDabei: [],
