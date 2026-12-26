@@ -140,17 +140,26 @@ window.GESCHICHTEN = [
   },
   {
     nr: "06",
-    titel: "Das Weihnachts-Special",
+    titel: "Der Korkenklau von Montzen",
     genre: "Für Romy, Loïc und Gina",
     datum: "24.12.2026",
-    dauer: "",
+    dauer: "42 Min.",
     farbe: "#2F6B4F",
     schrift: "#ECEAE4",
     bild: "bilder/06-korkenklau.jpg",
-    audio: "",
-    beschreibung: "",
-    mitDabei: [],
-    kapitel: [],
+    audio: "audio/06-korkenklau.m4a",
+    beschreibung:
+      "Zweiter Weihnachtstag bei Danny und Gina: Raclette in der Küche, Ginas Programm am Kühlschrank und oben im Winter Wonderland das große Korkenzählen. Doch als Danny den Kübel ausleert, sind die Korken verschwunden. Wer hat sie genommen? Und warum liegt da plötzlich Hundespielzeug?",
+    mitDabei: ["Danny", "Gina", "Romy", "Loïc", "Svenja", "Thomas", "Jerry", "Veronique", "Kelly", "Patschi", "Göran", "Gianna", "Kilian", "Pascal"],
+    kapitel: [
+      ["Zweiter Weihnachtstag", "0:58"],
+      ["Raclette", "7:57"],
+      ["Winter Wonderland", "13:13"],
+      ["Der erste Verdacht", "17:43"],
+      ["Ginas Programm", "23:22"],
+      ["Die Spur", "29:53"],
+      ["Der Kranz", "34:34"]
+    ],
     sichtbarAb: "2026-12-24"
   }
 ];
